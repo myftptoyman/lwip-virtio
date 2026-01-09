@@ -1,0 +1,20 @@
+# Build outputs
+*.o
+*.elf
+*.bin
+*.dump
+firmware.*
+
+# Host binaries
+host/slirp_bridge
+host/debug_bridge
+host/slirp_test
+host/slirp/
+
+# Temp files
+*.swp
+*~
+.DS_Store
+
+# Socket files
+*.sock
